@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-13
+
 ### Added
 
 - First version of the WaterFurnace integration: it signs in to the WaterFurnace cloud (Symphony) and offers one read-only heat pump device per gateway.
@@ -25,4 +27,5 @@ the notes of the version's GitHub Release.
 
 - The demonstration devices, weather provider and scene entries of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-waterfurnace/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-waterfurnace/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-waterfurnace/releases/tag/v1.1.0
