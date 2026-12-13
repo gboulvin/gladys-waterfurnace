@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b4f8a"/>
+      <stop offset="1" stop-color="#0a2f57"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <!-- ground -->
+  <rect y="330" width="800" height="204" fill="#5b3a21"/>
+  <rect y="330" width="800" height="10" fill="#3f8f3f"/>
+  <!-- house -->
+  <polygon points="400,70 560,190 240,190" fill="#e8eef5"/>
+  <rect x="270" y="190" width="260" height="140" fill="#f6f9fc"/>
+  <rect x="380" y="250" width="40" height="80" fill="#e4572e"/>
+  <!-- loop pipe in the ground -->
+  <path d="M400 330 V380 H200 V470 H600 V380 H400" fill="none" stroke="#f2a33a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M200 420 H600" stroke="#f2a33a" stroke-width="12" stroke-dasharray="1 0"/>
+  <!-- flame / water drop pictogram -->
+  <path d="M400 105 c-18 24 -26 36 -26 50 a26 26 0 0 0 52 0 c0 -14 -8 -26 -26 -50z" fill="#e4572e"/>
+  <text x="400" y="60" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="#ffffff" text-anchor="middle">WaterFurnace</text>
+  <text x="400" y="515" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#ffd9a0" text-anchor="middle">Geothermal heat pumps</text>
+</svg>

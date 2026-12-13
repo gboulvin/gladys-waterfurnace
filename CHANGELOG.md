@@ -12,6 +12,17 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the WaterFurnace integration, created from the Gladys JavaScript template.
+- First version of the WaterFurnace integration: it signs in to the WaterFurnace cloud (Symphony) and offers one read-only heat pump device per gateway.
+- Features: room temperature and humidity, heating and cooling setpoints, entering water, leaving water and leaving air temperatures, five power draws and the mode of operation.
+- Scene triggers "Mode of operation changed" and "Heat pump offline", scene action "Refresh a heat pump", dashboard widget "Heat pump", and a "Test the connection" button.
+- Documentation and manifest texts in English, French, German and Spanish, and a cover image.
+
+### Changed
+
+- The SDK `@gladysassistant/integration-sdk` is already at its latest version (0.16.1).
+
+### Removed
+
+- The demonstration devices, weather provider and scene entries of the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-waterfurnace/commits/main
