@@ -1,6 +1,6 @@
 {
   "name": "gladys-waterfurnace",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "WaterFurnace geothermal heat pump integration for Gladys Assistant.",
   "type": "module",
